@@ -1,0 +1,12 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: instana
+  region: us-east-1
+
+managedNodeGroups:
+  - name: instana
+    instanceTypes: ["t3a.medium"]
+    desiredCapacity: 4
+    spot: true
